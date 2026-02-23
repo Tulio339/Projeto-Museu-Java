@@ -1,10 +1,3 @@
-Excelente, Túlio! Um README bem escrito é o que diferencia um "trabalho de faculdade" de um projeto de engenharia de software. Ele serve como o manual de instruções para o recrutador que baixar o seu código.
-
-Aqui está um modelo completo e profissional para o seu projeto do Museu. Você pode criar um arquivo chamado README.md na raiz da pasta TrabalhoFinalv5 e colar este conteúdo:
-
-🏛️ Sistema de Gestão de Museu
-Este projeto é uma aplicação desktop desenvolvida em Java para a gestão completa de um acervo museológico, controle de funcionários e agendamento de visitas. O sistema foi projetado utilizando os princípios de Programação Orientada a Objetos (POO) e possui uma interface gráfica amigável para o usuário final.
-
 ## 🚀 Funcionalidades
 
 O sistema oferece módulos de CRUD (Create, Read, Update, Delete) para as seguintes entidades:
@@ -58,5 +51,5 @@ Rodar a Aplicação:
 Execute a classe guiPrincipal.java para abrir o menu inicial do sistema.
 
 👨‍💻 Autor
-Túlio Mota Lima
+Túlio Lima,Leandro Rabelo e Rafael Moreira
 Estudante de Sistemas de Informação na Universidade Federal de Uberlândia (UFU).
